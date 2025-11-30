@@ -27,3 +27,4 @@ PyGame
 # Other PyGame projects
 
 - [Snake Game](https://github.com/mislangc/snakeGame)
+- [Dodge Collect Game](https://github.com/mislangc/dodgeCollectGame)
